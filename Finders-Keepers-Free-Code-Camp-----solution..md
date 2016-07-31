@@ -20,11 +20,11 @@ The Idea of the code is that I use .map() to go through the array. I give it a c
 Then I use .indexOf(), and go through the Array **a** looking for **true** values. Then .indexOf() returns the Index(_the position_) of each **true** value in the Array. And then it goes through a simple loop that says - if **a** is true, then return the value in **arr** Array.
 
 `function findElement(arr, func) {`<br>
-  `var a = arr.map(func);`
-  `var correct = a.indexOf(true);`
-	`if (a){`
-  `return arr[correct];`
-  `}`
-`}`
+  `var a = arr.map(func);`<br>
+  `var correct = a.indexOf(true);`<br>
+	`if (a){`<br>
+  `return arr[correct];`<br>
+  `}`<br>
+`}`<br>
 
 
