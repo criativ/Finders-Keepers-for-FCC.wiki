@@ -7,21 +7,21 @@ Create a function that looks through an array (first argument) and returns the f
 
 **Given Code to start with:**
 
-`function findElement(arr, func) {`
-  `var num = 0;`
-  `return num;`
-`}`
+function findElement(arr, func) {
+  var num = 0;
+  return num;
+}
 
-`findElement([1, 2, 3, 4], function(num){ return num % 2 === 0; });`
+findElement([1, 2, 3, 4], function(num){ return num % 2 === 0; });
 
 **My solution:**
 
-`function findElement(arr, func) {`
-  `var a = arr.map(func);`
-  `var correct = a.indexOf(true);`
-	`if (a){`
-  `return arr[correct];`
-  `}`
-`}`
+function findElement(arr, func) {
+  var a = arr.map(func);
+  var correct = a.indexOf(true);
+	if (a){
+  return arr[correct];
+  }
+}
 
 
