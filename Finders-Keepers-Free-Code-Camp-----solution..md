@@ -5,7 +5,7 @@ This is a simple solution made by me. And the very first Git document for me, so
 # **The assignment:**
 Create a function that looks through an array (first argument) and returns the first element in the array that passes a truth test (second argument).
 
-**Given Code to start with:**
+## **Given Code to start with:**
 
 function findElement(arr, func) {
   var num = 0;
@@ -14,7 +14,10 @@ function findElement(arr, func) {
 
 findElement([1, 2, 3, 4], function(num){ return num % 2 === 0; });
 
-**My solution:**
+## **My solution:**
+
+The Idea of the code is that I use .map() to go through the array. I give it a condition that it should search for - **func**. So if it finds the value in array that fits the condition it returns **true**, if it doesn't, it returns **false**.
+Then I use .indexOf(), and go through the Array **a** looking for **true **values. Then .indexOf() returns the Index(_the position_) of each **true** value in the Array. And then it goes through a simple loop that says - if **a** is true, then return the value in **arr **Array.
 
 function findElement(arr, func) {
   var a = arr.map(func);
