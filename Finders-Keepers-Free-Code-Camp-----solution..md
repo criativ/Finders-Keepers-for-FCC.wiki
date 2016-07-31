@@ -1,6 +1,6 @@
 Welcome to the Finders-Keepers-for-FCC wiki!
 
-I hope it'll help you.
+I hope it'll help you.<br>
 This is a simple solution made by me. And the very first Git document for me, so... don't be harsh on me, ok? :)
 P.S. And I think this is the first time I used the javaScript **functional** language the way I should... without even thinking about it. - A function in a function - **JS is an amazing language!!!**
 
