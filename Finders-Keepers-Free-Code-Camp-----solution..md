@@ -7,10 +7,10 @@ Create a function that looks through an array (first argument) and returns the f
 
 ## **Given Code to start with:**
 
-function findElement(arr, func) {
-  var num = 0;
-  return num;
-}
+`function findElement(arr, func) {`<br>
+  `var num = 0;`<br>
+  `return num;`<br>
+`}`<br>
 
 findElement([1, 2, 3, 4], function(num){ return num % 2 === 0; });
 
